@@ -60,6 +60,15 @@
       "views": [
         {
           "class": "DepictionHeaderView",
+          "title": "0.5.13-beta"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Nút Backup Apps chỉ lưu RRS, không Change Device hoặc xóa dữ liệu\n- Chụp keychain Zalo khi chuyển sang HIOS sau khi đăng nhập\n- Kiểm tra đủ khóa phiên trước khi xác nhận backup\n- Sửa truy vấn keychain trả về thành công nhưng không có dữ liệu",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionHeaderView",
           "title": "0.5.12-beta"
         },
         {
