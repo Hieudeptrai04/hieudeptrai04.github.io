@@ -60,6 +60,15 @@
       "views": [
         {
           "class": "DepictionHeaderView",
+          "title": "0.5.10-beta"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Đăng nhập key qua panel babyboo.space, xác thực chữ ký RSA\n- Change Device kiểm tra config, filter và keychain trước khi xóa dữ liệu\n- Backup kiểm tra Data, AppGroup, keychain và tar trước khi lưu\n- Restore giữ dữ liệu nếu replay keychain chưa thành công",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionHeaderView",
           "title": "4.3.32"
         },
         {
