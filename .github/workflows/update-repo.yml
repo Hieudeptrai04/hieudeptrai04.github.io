@@ -121,7 +121,13 @@ jobs:
             # with Packages, so make sure one can't linger.
             rm -f "$D/Packages.bz2"
 
-            NEWEST=$(printf '%s\n' $VERLIST | sort -V | tail -1)
+            # Compare Debian versions with epoch support (1:0.5.10 > 4.3.34).
+            NEWEST=""
+            for VER in $VERLIST; do
+              if [ -z "$NEWEST" ] || dpkg --compare-versions "$VER" gt "$NEWEST"; then
+                NEWEST="$VER"
+              fi
+            done
             if [ -f "$D/Release" ] && [ -n "$NEWEST" ]; then
               sed -i "s|^Version: .*|Version: $NEWEST|" "$D/Release"
               echo "  Release Version -> $NEWEST"
