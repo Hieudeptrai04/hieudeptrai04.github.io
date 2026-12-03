@@ -60,6 +60,15 @@
       "views": [
         {
           "class": "DepictionHeaderView",
+          "title": "0.5.14-beta"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Zalo tự chụp keychain đăng nhập sau khi mở và khi chuyển sang HIOS\n- Giữ bản chụp hợp lệ đủ thời gian để chọn app và đặt tên RRS\n- Báo rõ cách chụp lại phiên khi chưa có keychain, không yêu cầu đăng nhập lại nếu tài khoản vẫn mở",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionHeaderView",
           "title": "0.5.13-beta"
         },
         {
