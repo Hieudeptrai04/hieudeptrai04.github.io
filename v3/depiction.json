@@ -60,6 +60,15 @@
       "views": [
         {
           "class": "DepictionHeaderView",
+          "title": "0.5.12-beta"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- AIDA64 chỉ dùng kiểm tra model fake, không còn chặn Change Device khi được tick từ bản cũ\n- Backup thử đọc lại secret keychain đồng bộ của Zalo/Viber\n- Hiển thị nguyên nhân khi thiếu keychain và thêm log chẩn đoán vào Copy Log Debug\n- Dữ liệu gốc vẫn được giữ nếu backup chưa đủ khóa đăng nhập",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionHeaderView",
           "title": "0.5.10-beta"
         },
         {
